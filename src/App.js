@@ -1,24 +1,47 @@
-import logo from './logo.svg';
+import React, {useState} from "react";
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+  <div className="container">
+    <div className="calculator">
+      <form action="">
+      <div className="display">
+        <input type="text"/>
+      </div>
+      <div>
+        <input type="button" value="AC"/>
+        <input type="button" value="DE"/>
+        <input type="button" value="."/>
+        <input type="button" value="/"/>
+      </div>
+      <div>
+        <input type="button" value="7"/>
+        <input type="button" value="8"/>
+        <input type="button" value="9"/>
+        <input type="button" value="*"/>
+      </div>
+      <div>
+        <input type="button" value="4"/>
+        <input type="button" value="5"/>
+        <input type="button" value="6"/>
+        <input type="button" value="+"/>
+      </div>
+      <div>
+        <input type="button" value="1"/>
+        <input type="button" value="2"/>
+        <input type="button" value="3"/>
+        <input type="button" value="-"/>
+      </div>
+      <div>
+        <input type="button" value="00"/>
+        <input type="button" value="0"/>
+        <input type="button" value="="/>
+      </div>
+        </form>
+        </div>
+  </div>
+
   );
 }
 
